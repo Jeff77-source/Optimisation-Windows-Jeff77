@@ -7,47 +7,43 @@
 <title>Outils Windows Jeff77 - V50.0.1.5 Gold / V50.0.1.0 Essai</title>
 <style>
 :root{
---primary:#2563eb;
---primary-dark:#1d4ed8;
---accent:#059669;
---bg:#f8fafc;
---card-bg:#ffffff;
---text:#1e293b;
---border:#e2e8f0;
+--blue:#0078D4;
+--gold:#FFD700;
+--gold-dark:#b8860b;
+--bg:#f0f2f5;
 }
 *{box-sizing:border-box;}
 body{
 margin:0;
-padding:16px;
+padding:12px;
 background:var(--bg);
-font-family:system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-line-height:1.6;
-color:var(--text);
+font-family:"Segoe UI",Tahoma,sans-serif;
+line-height:1.5;
+color:#333;
 }
 .wrapper{
-max-width:1150px;
+max-width:1200px;
 margin:auto;
-background:var(--card-bg);
-padding:30px;
-border-radius:16px;
-box-shadow:0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.05);
+background:#fff;
+padding:20px;
+border-radius:12px;
+box-shadow:0 8px 30px rgba(0,0,0,0.08);
 display:flex;
 flex-direction:column;
 align-items:center;
 }
 header{
 text-align:center;
-border-bottom:2px solid var(--border);
-padding-bottom:20px;
-margin-bottom:30px;
+border-bottom:4px solid var(--blue);
+padding-bottom:15px;
+margin-bottom:25px;
 width:100%;
 }
 h1{
-margin:15px 0 10px 0;
-font-size:clamp(1.8rem,3.5vw,2.5rem);
-color:var(--primary);
-font-weight:800;
-letter-spacing:-0.025em;
+margin:20px 0 10px 0;
+font-size:clamp(1.6rem,4vw,2.8rem);
+color:var(--blue);
+text-align:center;
 }
 .logo-link{
 display:inline-block;
@@ -56,164 +52,139 @@ margin:0 auto 15px auto;
 }
 .header-logo{
 display:block;
-width:220px;
+width:250px;
 height:auto;
-border-radius:12px;
-transition:transform 0.25s ease;
-box-shadow:0 4px 12px rgba(0,0,0,0.08);
+border-radius:8px;
+transition:transform 0.2s;
 }
 .header-logo:hover{
-transform:scale(1.03);
+transform:scale(1.02);
 }
 .tagline{
-font-weight:600;
-margin:0 0 15px 0;
-font-size:1.15rem;
-color:#475569;
+font-weight:bold;
+margin-top:0;
+margin-bottom:20px;
+font-size:1.2em;
+text-align:center;
 }
 .version{
-margin-top:8px;
-font-weight:500;
-color:#334155;
-font-size:0.95rem;
-background:#eff6ff;
-padding:10px 16px;
-border-radius:8px;
-display:inline-block;
-border:1px solid #dbeafe;
+margin-top:10px;
+font-weight:bold;
+color:#0a5ea8;
+font-size:0.9em;
+opacity:0.8;
+text-align:center;
 }
 .version-date{
-display:inline-block;
+display:block;
 font-size:0.85rem;
-color:#64748b;
-margin-left:8px;
+color:#444;
+margin-top:4px;
+font-weight:normal;
 }
 .highlight-cert{
-background:#f1f5f9;
-border-left:4px solid var(--primary);
-padding:16px;
-border-radius:0 8px 8px 0;
-margin-top:10px;
-font-size:0.92rem;
+background:#e8f3ff;
+border-left:5px solid var(--blue);
+padding:12px;
+margin-top:15px;
+font-size:0.95rem;
+font-weight:500;
 text-align:left;
 width:100%;
-color:#334155;
 }
 .feature-grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-gap:24px;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
 width:100%;
-margin-top:25px;
+margin-top:20px;
 }
 .card{
-border:1px solid var(--border);
-border-top:4px solid var(--primary);
-border-radius:12px;
-padding:22px;
-background:var(--card-bg);
+border:1px solid #e5e5e5;
+border-top:5px solid var(--blue);
+border-radius:10px;
+padding:18px;
+background:#fff;
 text-align:left;
-box-shadow:0 1px 3px rgba(0,0,0,0.02);
-transition:transform 0.2s ease, box-shadow 0.2s ease;
-}
-.card:hover{
-transform:translateY(-3px);
-box-shadow:0 10px 15px -3px rgba(0,0,0,0.05);
 }
 h2{
 margin-top:0;
-font-size:1.15rem;
-color:var(--primary);
-font-weight:700;
+font-size:1.2rem;
+color:#0078D4;
 }
 .avis{
-font-size:0.84rem;
-background:#f8fafc;
-padding:10px 12px;
-border-left:3px solid var(--accent);
-border-radius:0 6px 6px 0;
-margin-top:14px;
-color:#0f172a;
-font-style:italic;
+font-size:0.85rem;
+background:#f0f7ff;
+padding:8px;
+border-left:3px solid var(--blue);
+margin-top:8px;
 }
 .btn{
 display:block;
 width:100%;
-max-width:400px;
+max-width:420px;
 margin:12px auto;
-padding:14px 20px;
+padding:15px;
 text-align:center;
-border-radius:10px;
+border-radius:8px;
 text-decoration:none;
 font-weight:bold;
-transition:all 0.2s ease;
+transition:0.2s;
 }
 .btn-trial{
-background:#10b981;
-color:#ffffff;
+background:#00ff88;
+color:#004d2c;
 text-transform:uppercase;
-font-size:0.95rem;
-letter-spacing:0.025em;
-box-shadow:0 4px 12px rgba(16,185,129,0.25);
-}
-.btn-trial:hover{
-background:#059669;
 }
 .btn-gold{
-background:linear-gradient(135deg,#f59e0b,#d97706,#b45309);
-color:#fff;
-padding:16px;
-font-size:1.1rem;
+background:linear-gradient(135deg,#ffd700,#d4af37,#b8860b);
+color:#000;
+padding:18px;
+font-size:1.05rem;
 border-radius:10px;
-font-weight:800;
-box-shadow:0 4px 15px rgba(217,119,6,0.3);
-}
-.btn-gold:hover{
-filter:brightness(1.08);
+font-weight:900;
 }
 .verdict{
-margin-top:35px;
+margin-top:15px;
 padding:25px;
-border:2px solid #e2e8f0;
-border-radius:14px;
+border:3px solid var(--blue);
+border-radius:15px;
 text-align:center;
-background:linear-gradient(to bottom,#ffffff,#f8fafc);
+background:#f0f7ff;
 width:100%;
 }
 .stars{
-font-size:2.2rem;
-color:#f59e0b;
-letter-spacing:4px;
+font-size:2.8rem;
+color:var(--gold);
 }
 .score{
-font-size:1.8rem;
-font-weight:800;
-color:var(--primary);
-margin:5px 0;
+font-size:2rem;
+font-weight:bold;
+color:#0078D4;
 }
 .footer-site-link{
-margin:20px 0 10px 0;
-font-size:1.05rem;
+margin:10px 0;
+font-size:1.1rem;
 text-align:center;
 }
 .footer-site-link a{
-color:var(--primary);
+color:var(--blue);
 text-decoration:none;
-font-weight:600;
-transition:color 0.2s;
+font-weight:bold;
+border-bottom:2px solid transparent;
+transition:0.2s;
 }
 .footer-site-link a:hover{
-color:var(--primary-dark);
-text-decoration:underline;
+border-bottom:2px solid var(--blue);
 }
 .footer{
 text-align:center;
-margin-top:15px;
+margin-top:10px;
 padding-top:20px;
 font-size:0.85rem;
-color:#94a3b8;
+color:#777;
 width:100%;
-border-top:1px solid var(--border);
+border-top:1px solid #eee;
 }
 </style>
 </head>
@@ -228,137 +199,141 @@ class="header-logo">
 </a>
 <p class="tagline">Le Couteau Suisse Informatique</p>
 <div class="version">
-<b>Édition Actuelle : V50.0.1.5</b> (Membres Gold)
-<span class="version-date">| MAJ : 17 Décembre 2026</span><br>
-<b>Version d'Essai : V50.0.1.0</b>
-<span class="version-date">| MAJ : 12 Novembre 2026</span><br>
-<span style="font-size:0.85rem;color:#64748b;margin-top:4px;display:inline-block;">Format Portable 100% Autonome • Certificat officiel Jeff77 RSA 2048-bit • Validité du certificat : 10 ans</span>
+Version actuelle : <b>V50.0.1.5</b> (Membres Gold)
+<span class="version-date">Dernière mise à jour Gold : 17 Décembre 2026</span>
+Version d'essai (bridée) : <b>V50.0.1.0</b> <span style="color:#444;font-weight:normal;">(12 Novembre 2026)</span><br>
+100% Portable • Certificat officiel Jeff77 • RSA 2048-bit • Valide 10 ans
 </div>
 </header>
 <div class="highlight-cert">
 🚀 <b>Nouveautés V50.0.1.5 (17 Décembre 2026 – Gold uniquement) :</b><br>
 <br>
-• <b>Suppression de l'Historique Windows Defender :</b> Amélioration de la procédure de suppression afin de permettre un nettoyage plus complet de l'historique.<br>
+✅ <b>Suppression de l'Historique Windows Defender :</b> Amélioration de la procédure de suppression afin de prendre en charge davantage d'éléments de l'historique de protection et de permettre un nettoyage plus complet.<br>
 <br>
-• <b>Instructions de suppression :</b> Amélioration du popup explicatif afin de guider plus clairement l'utilisateur dans les différentes étapes de l'opération, notamment après le premier redémarrage.<br>
-<br>
-• <b>Relance de la suppression :</b> Précision des instructions demandant de relancer la suppression de l'historique depuis les Outils Windows après le premier redémarrage, afin que le nettoyage puisse être effectué.<br>
-<br>
-• <b>Fin de l'opération :</b> Clarification des indications concernant le redémarrage nécessaire à la poursuite de l'opération et la réactivation des deux protections une fois celle-ci terminée.<br>
+✅ <b>Instructions Windows Defender :</b> Amélioration du popup explicatif avec des indications plus précises sur les différentes étapes de la procédure, les redémarrages nécessaires, la relance de la suppression et la réactivation des protections.<br>
 <br>
 🚀 <b>Nouveautés V50.0.1.4 (15 Décembre 2026 – Gold uniquement) :</b><br>
 <br>
-• <b>Microsoft Windows Defender – Analyse personnalisée :</b> Ajout d'une nouvelle fonctionnalité permettant de sélectionner un dossier ou un emplacement spécifique à analyser avec Windows Defender, sans lancer une analyse complète de l'ordinateur.<br>
+✅ <b>Microsoft Windows Defender – Analyse personnalisée :</b> Ajout d'une nouvelle fonctionnalité permettant de sélectionner un dossier ou un emplacement spécifique à analyser avec Windows Defender, sans lancer une analyse complète de l'ordinateur.<br>
 <br>
-• <b>Comptes rendus des analyses Windows Defender :</b> Amélioration de la récupération et de la présentation des résultats des analyses rapides, complètes et personnalisées, avec une exploitation améliorée des journaux Windows Defender.<br>
+✅ <b>Comptes rendus des analyses Windows Defender :</b> Amélioration de la récupération et de la présentation des résultats des analyses rapides, complètes et personnalisées, avec exploitation des journaux Windows Defender pour fournir des informations plus précises sur les analyses effectuées.<br>
 <br>
-• <b>Identification des menaces :</b> Amélioration de l'interprétation des événements Windows Defender afin de distinguer les détections liées aux analyses effectuées de celles provenant de la protection en temps réel.<br>
+✅ <b>Identification des menaces :</b> Amélioration de l'interprétation des événements Windows Defender afin de distinguer les détections réellement liées aux analyses effectuées des événements provenant de la protection en temps réel.<br>
 <br>
-• <b>Vérification des actions :</b> Amélioration du suivi des actions entreprises par Windows Defender, notamment la mise en quarantaine ou la suppression des menaces détectées, avec vérification des résultats lorsque les informations sont disponibles.<br>
+✅ <b>Vérification des actions :</b> Amélioration du suivi des actions entreprises par Windows Defender, notamment la mise en quarantaine ou la suppression des menaces détectées, avec vérification des résultats lorsque les informations sont disponibles.<br>
 <br>
-• <b>Suivi des analyses :</b> Amélioration de la récupération des informations relatives au début et à la fin des analyses, à leur durée et à la fiabilité des comptes rendus affichés.<br>
+✅ <b>Suivi des analyses :</b> Amélioration de la récupération des informations relatives au début et à la fin des analyses, à leur durée et à la fiabilité des comptes rendus affichés.<br>
 <br>
-• <b>Historique de Protection Windows :</b> Amélioration de l'accès à l'historique de protection après une analyse lorsqu'une menace est signalée.<br>
+✅ <b>Historique de protection Windows :</b> Amélioration de l'accès à l'historique de protection après une analyse lorsqu'une menace est signalée.<br>
 <br>
-• <b>Suppression de l'Historique Windows Defender :</b> Amélioration de la procédure de suppression, avec une meilleure prise en charge des éléments concernés et vérification du résultat obtenu.<br>
+✅ <b>Suppression de l'Historique Windows Defender :</b> Amélioration de la procédure de suppression, avec vérification effective du résultat obtenu, y compris lorsque la Protection contre les falsifications doit être temporairement désactivée.<br>
 <br>
-• <b>Windows Defender – Analyse périodique :</b> Amélioration des informations et des instructions concernant l'activation de l'Analyse périodique, notamment lorsque Windows utilise un antivirus tiers.<br>
+✅ <b>Windows Defender – Analyse périodique :</b> Amélioration des informations et des instructions concernant l'activation de l'Analyse périodique, notamment lorsque Windows utilise un antivirus tiers.<br>
 <br>
-• <b>Détection de Windows Defender :</b> Optimisation de la détection de son état de fonctionnement et de son activation.<br>
+✅ <b>Détection de Windows Defender :</b> Optimisation de la détection de son état de fonctionnement et de son activation.<br>
 <br>
 🚀 <b>Nouveautés V50.0.1.3 (11 Décembre 2026) :</b><br>
 <br>
-• <b>Microsoft Windows Malicious Software Removal Tool (MRT) :</b> Amélioration du compte rendu d'analyse avec un récapitulatif plus complet comprenant les dates de début et de fin de l'analyse, sa durée et son résultat.<br>
+✅ <b>Microsoft Windows Malicious Software Removal Tool (MRT) – Compte rendu d'analyse :</b> Enrichissement du popup existant avec un récapitulatif plus complet comprenant les dates de début et de fin de l'analyse, sa durée et son résultat.<br>
 <br>
-• <b>Détection des menaces :</b> Amélioration de la récupération et de l'interprétation des résultats du journal MRT, avec une meilleure identification des menaces détectées et des actions effectuées.<br>
+✅ <b>Détection des menaces :</b> Amélioration de la récupération et de l'interprétation des résultats du journal MRT, avec affichage du nom des menaces éventuellement détectées et des actions effectuées.<br>
 <br>
-• <b>Historique de Protection Windows :</b> Ouverture automatique de l'Historique de Protection après validation du popup lorsqu'une menace est signalée dans le journal MRT.<br>
+✅ <b>Historique de protection Windows :</b> Ouverture automatique de l'historique de protection après validation du popup lorsqu'une menace est signalée dans le journal MRT.<br>
 <br>
-• <b>Antivirus tiers :</b> Ajout d'explications complémentaires concernant la consultation de l'Historique de Protection lorsque Windows utilise un antivirus tiers. Le journal MRT reste la référence pour connaître le résultat de son analyse.<br>
+✅ <b>Informations complémentaires :</b> Ajout de précisions concernant la consultation de l'historique de protection lorsque Windows utilise un antivirus tiers, avec rappel que le journal MRT reste la référence pour les résultats de son analyse.<br>
 <br>
-• <b>Validité des versions :</b> Ajustement de la durée de validité des licences Gold, désormais fixée à 90 jours, et des versions d'essai, désormais fixée à 30 jours, afin de favoriser l'utilisation de versions récentes et adaptées aux évolutions de Windows.<br>
+✅ <b>Mises à jour Windows :</b> Mises à jour diverses liées aux évolutions de Windows.<br>
 <br>
-• <b>Mises à jour Windows :</b> Divers ajustements liés aux évolutions de Windows.<br>
+🚀 <b>Gestion des versions et durées de validité :</b><br>
+<br>
+✅ <b>Version Gold :</b> Durée de validité ajustée de 120 à <b>90 jours</b>.<br>
+✅ <b>Version d'Essai :</b> Durée de validité ajustée de 90 à <b>30 jours</b>.<br>
+<br>
+💡 <b>Pourquoi ce changement ?</b> Windows évolue rapidement au fil des mises à jour et des nouvelles fonctionnalités. La réduction des durées de validité encourage l'utilisation d'une version récente des Outils Windows, limite les risques d'obsolescence et permet de disposer d'outils aussi à jour que possible, en adéquation avec les évolutions du système d'exploitation.<br>
 <br>
 🚀 <b>Nouveautés V50.0.1.2 (Gold uniquement) :</b><br>
 <br>
-• <b>Matériel Installé – Mémoire RAM :</b> Regroupement de toutes les fonctions directement dans le menu principal : description de la mémoire, diagnostic RAM et consultation des résultats du diagnostic.<br>
+✅ <b>Matériel Installé – Mémoire RAM :</b> Regroupement de toutes les fonctions directement dans le menu principal : description de la mémoire, diagnostic RAM et consultation des résultats du diagnostic.<br>
 <br>
-• <b>Diagnostic RAM :</b> Automatisation et amélioration de la recherche et de l'affichage des résultats, avec indication claire lorsqu'aucune erreur n'est détectée.<br>
+✅ <b>Diagnostic RAM :</b> Automatisation et amélioration de la recherche et de l'affichage des résultats, avec indication claire lorsqu'aucune erreur n'est détectée.<br>
 <br>
-• <b>Matériel Installé – Disques Durs et Amovibles :</b> Regroupement de toutes les fonctions directement dans le menu principal : description des disques et optimisation.<br>
+✅ <b>Matériel Installé – Disques Durs et Amovibles :</b> Regroupement de toutes les fonctions directement dans le menu principal : description des disques et optimisation.<br>
 <br>
-• <b>Windows Defender – Scan Hors Ligne :</b> Amélioration de l'affichage des résultats du scan, avec une présentation plus claire des informations et des actions éventuellement détectées.<br>
+✅ <b>Windows Defender – Scan Hors Ligne :</b> Amélioration de l'affichage des résultats du scan, avec une présentation plus claire des informations et des actions éventuellement détectées.<br>
 <br>
-• <b>Windows Defender – Historique de Protection :</b> Accès direct à l'historique de protection de Windows après validation du popup de résultat du Scan Hors Ligne.<br>
+✅ <b>Windows Defender – Historique de Protection :</b> Accès direct à l'historique de protection de Windows après validation du popup de résultat du Scan Hors Ligne.<br>
 <br>
 🚀 <b>Nouveautés V50.0.1.1 (Gold uniquement) :</b><br>
 <br>
-• <b>Menu Pilotes / Drivers :</b> Ajout de la recherche des mises à jour des pilotes via Windows Update directement depuis le menu Pilotes / Drivers.<br>
+✅ <b>Menu Pilotes / Drivers :</b> Ajout de l'accès direct à la recherche des mises à jour des pilotes via Windows Update.<br>
 <br>
-• <b>Mises à jour Windows :</b> Mises à jour diverses liées aux dernières mises à jour Windows.<br>
+✅ <b>Mises à jour Windows :</b> Mises à jour diverses liées aux dernières évolutions de Windows.<br>
 <br>
 🚀 <b>Nouveautés V50.0.1.0 (Gold et Essai) :</b><br>
 <br>
-• <b>PowerShell :</b> Amélioration des fonctions d'installation, de mise à jour et de désinstallation de PowerShell.<br>
+✅ <b>PowerShell :</b> Amélioration des fonctions d'installation, de mise à jour et de désinstallation de PowerShell.<br>
 <br>
-• <b>Affichage et gestion des versions :</b> Optimisation de la présentation et de la gestion des différentes versions de PowerShell.<br>
+✅ <b>Affichage et gestion des versions :</b> Optimisation de la présentation et de la gestion des différentes versions de PowerShell.<br>
 <br>
 🚀 <b>Nouveautés V50.0.0.9 (Gold uniquement) :</b><br>
 <br>
-• <b>Améliorations et optimisations :</b> Diverses améliorations apportées aux Outils Windows.<br>
+✅ <b>Améliorations et optimisations :</b> Diverses améliorations apportées aux Outils Windows.<br>
 <br>
-• <b>Optimisation de livraison :</b> Correction d'un bug mineur d'affichage pouvant survenir sur certaines configurations dans le module « Désactiver l'optimisation de livraison ».<br>
+✅ <b>Optimisation de livraison :</b> Correction d'un bug mineur d'affichage pouvant survenir sur certaines configurations dans le module « Désactiver l'optimisation de livraison ».<br>
 <br>
 🚀 <b>Nouveautés V50.0.0.8 (Gold uniquement) :</b><br>
 <br>
-• <b>Vérification de l’intégrité des ISO Windows :</b> Optimisation de la recherche automatique des empreintes SHA-256 sur les pages Microsoft et les catalogues spécialisés.<br>
+✅ <b>Vérification des ISO Windows :</b> Optimisation de la recherche automatique des empreintes SHA-256 sur les pages Microsoft et les catalogues spécialisés.<br>
 <br>
-• <b>Diagnostics et fiabilité :</b> Amélioration de l’interprétation des références retrouvées, avec exploitation de la base Jeff77 existante et meilleure gestion des recherches hors connexion et des erreurs réseau.<br>
+✅ <b>Contrôles et diagnostics :</b> Fiabilisation des résultats selon les références SHA-256 retrouvées, avec prise en compte de la base Jeff77 existante et meilleure gestion des recherches hors connexion et des erreurs réseau.<br>
 <br>
 🚀 <b>Nouveautés V50.0.0.7 (Gold uniquement) :</b><br>
 <br>
-• <b>Analyse des fichiers ISO Windows :</b> Amélioration de l'identification des versions et éditions de Windows présentes dans les images ISO, avec optimisation de l'affichage des informations détaillées.<br>
+✅ <b>Analyse des fichiers ISO Windows :</b> Amélioration de l'identification des versions et éditions de Windows et de l'affichage des informations détaillées.<br>
 <br>
-• <b>Vérification de l'intégrité des ISO :</b> Ajout d'une nouvelle fonction permettant de contrôler les fichiers essentiels, de calculer l'empreinte SHA-256 et de la comparer avec une empreinte de référence Microsoft lorsqu'elle est disponible.<br>
+✅ <b>Vérification de l'intégrité des ISO :</b> Nouvelle fonction de contrôle des fichiers essentiels, de calcul de l'empreinte SHA-256 et de comparaison avec une empreinte de référence Microsoft lorsqu'elle est disponible.<br>
 <br>
 🚀 <b>Nouveautés V50.0.0.6 (Gold et Essai) :</b><br>
 <br>
-• <b>Navigateurs Internet :</b> Ajout de l'extension gratuite « Bloqueur de Pubs uBlock Origin », permettant de bloquer les publicités intrusives et de nombreux traqueurs publicitaires pour une navigation plus fluide et une meilleure protection de la vie privée. uBlock Origin est utilisé sur Firefox et uBlock Origin Lite sur les navigateurs Chromium.<br>
+✅ <b>Navigateurs Internet :</b> Ajout de l'extension gratuite « Bloqueur de Pubs uBlock Origin » pour limiter les publicités intrusives et les traqueurs, et rendre la navigation plus fluide. uBlock Origin pour Firefox et uBlock Origin Lite pour les navigateurs Chromium.<br>
 <br>
 🚀 <b>Nouveautés V50.0.0.5 (Gold uniquement) :</b><br>
 <br>
-• <b>Gestion des Pilotes :</b> Optimisation de la recherche des mises à jour des pilotes, amélioration de leur identification et de leur affichage, et renforcement de la fiabilité et de la sécurité du nettoyage des pilotes obsolètes.<br>
+✅ <b>Gestion des Pilotes :</b> Optimisation de la recherche des mises à jour des pilotes, amélioration de leur identification et de leur affichage, et renforcement de la fiabilité et de la sécurité du nettoyage des pilotes obsolètes.<br>
 <br>
 🚀 <b>Nouveautés V50.0.0.4 (Gold et Essai) :</b><br>
 <br>
-• <b>Mise à Jour des Logiciels (Winget) :</b> Correction d'un risque de faux positif provoquant l'affichage injustifié du message « Accès refusé ».<br>
+✅ <b>Mise à Jour des Logiciels (Winget) :</b> Correction d'un risque de faux positif provoquant l'affichage injustifié du message « Accès refusé ».<br>
 <br>
-• <b>Détection Automatique de Batterie :</b> Optimisation de la détection de présence d'une batterie pour éviter certains blocages ou ralentissements.<br>
+✅ <b>Détection Automatique de Batterie :</b> Optimisation de la détection de présence d'une batterie pour éviter certains blocages ou ralentissements.<br>
 <br>
 🚀 <b>Fonctionnalités introduites en V50.0.0.3 (Gold uniquement) :</b><br>
 <br>
-• <b>Nouveau Module de Gestion des Pilotes :</b> Recherche des MAJ des Pilotes via Windows Update, Visualisation des Pilotes Installés via Windows Update et Nettoyage des Pilotes Obsolètes.<br>
+✅ <b>Nouveau Module de Gestion des Pilotes :</b> Recherche des Mises à Jour des Pilotes via Windows Update, Visualisation des Pilotes Installés via Windows Update et Nettoyage des Pilotes Obsolètes.<br>
 <br>
-• Améliorations diverses et optimisations de stabilité pour la version Gold.<br>
+✅ Améliorations diverses de stabilité et d'optimisation pour la version Gold.<br>
 <br>
-• Intégration des différents popups manquants sous un Windows "Famille" (popup de Détection Automatique de Batterie et popups d'Informations Diverses dans différents Modules).<br>
+✅ Intégration des différents popups manquants sous un Windows "Famille" (popup de Détection Automatique de Batterie et popups d'Informations Diverses dans différents Modules).<br>
 <br>
-• Intégration du nouveau logo officiel "Outils Windows".<br>
+✅ Intégration du nouveau logo officiel "Outils Windows".<br>
 <br>
-• Ajout de la prise en charge complète de "Windows 11 26H2" dans le module "STOP VERSIONS".<br>
+✅ Ajout de la prise en charge complète de "Windows 11 26H2" dans le module "STOP VERSIONS".<br>
 <br>
-• Modification des Couleurs par Défaut dans le module "Couleurs Interface" (Fond Bleu Clair et Texte Blanc).<br>
+✅ Modification des Couleurs par Défaut dans le module "Couleurs Interface" (Fond Bleu Clair et Texte Blanc).<br>
 <br>
-• <b>Sécurité :</b> Signature numérique et validation via la plateforme officielle <b>Kaspersky OpenTip</b> (<a href="https://opentip.kaspersky.com/" target="_blank">OpenTip</a>).<br>
+✅ <b>Développement Rigoureux & Sécurité :</b> Les Outils Windows de Jeff77 sont analysés et validés en collaboration directe avec les experts en cybersécurité du laboratoire <b>Kaspersky</b>.<br>
+<br>
+✅ <b>Transparence Totale :</b> Vous pouvez vérifier l'intégrité des outils en temps réel sur la plateforme officielle <a href="https://opentip.kaspersky.com/" target="_blank">Kaspersky OpenTip</a>.<br>
+<br>
+✅ <b>Engagement Qualité :</b> Chaque version est signée numériquement pour garantir son authenticité et sa sécurité. 🔑<br>
 <br>
 <b>Change Log :</b><br>
 <br>
-• <b>V50.0.1.5 - 17 Décembre 2026 (Gold uniquement) :</b> Amélioration de la procédure de suppression de l'Historique Windows Defender afin de permettre un nettoyage plus complet. Amélioration du popup d'instructions pour guider plus clairement l'utilisateur dans les différentes étapes de l'opération, notamment après le premier redémarrage. Précision des instructions demandant de relancer la suppression de l'historique depuis les Outils Windows après ce premier redémarrage. Clarification des indications concernant la poursuite de la suppression et la réactivation des deux protections une fois l'opération terminée.<br>
+• <b>V50.0.1.5 - 17 Décembre 2026 (Gold uniquement) :</b> Amélioration de la procédure de suppression de l'Historique Windows Defender afin de permettre un nettoyage plus complet des éléments enregistrés. Amélioration du popup d'instructions avec des indications plus claires concernant les différentes étapes, les redémarrages nécessaires, la relance de la suppression et la réactivation des protections.<br>
 <br>
-• <b>V50.0.1.4 - 15 Décembre 2026 (Gold uniquement) :</b> Améliorations Microsoft Windows Defender : ajout de l'analyse personnalisée permettant de sélectionner un dossier ou un emplacement spécifique sans lancer une analyse complète de l'ordinateur. Amélioration de la récupération et de la présentation des résultats des analyses rapides, complètes et personnalisées à partir des journaux Windows Defender. Amélioration de l'interprétation des événements afin de distinguer les détections liées aux analyses effectuées de celles provenant de la protection en temps réel. Amélioration du suivi des menaces et de la vérification des actions effectuées, notamment leur mise en quarantaine ou leur suppression. Optimisation du suivi des dates de début et de fin, de la durée et de la fiabilité des comptes rendus. Amélioration de l'accès à l'Historique de Protection lorsqu'une menace est signalée. Amélioration de la procédure de suppression de l'Historique Windows Defender, avec une meilleure prise en charge des éléments concernés et vérification du résultat obtenu. Amélioration des informations et instructions concernant l'activation de l'Analyse périodique, notamment en présence d'un antivirus tiers. Optimisation de la détection de l'état de fonctionnement et d'activation de Windows Defender.<br>
+• <b>V50.0.1.4 - 15 Décembre 2026 (Gold uniquement) :</b> Améliorations Microsoft Windows Defender : ajout de l'analyse personnalisée permettant de sélectionner un dossier ou un emplacement spécifique sans lancer une analyse complète de l'ordinateur. Amélioration de la récupération et de la présentation des résultats des analyses rapides, complètes et personnalisées à partir des journaux Windows Defender. Amélioration de l'interprétation des événements afin de distinguer les détections liées aux analyses de celles provenant de la protection en temps réel. Amélioration du suivi et de la vérification des actions effectuées sur les menaces détectées, notamment la mise en quarantaine ou la suppression. Optimisation du suivi des dates de début et de fin, de la durée et de la fiabilité des comptes rendus. Amélioration de l'accès à l'Historique de protection lorsqu'une menace est signalée. Amélioration de la suppression de l'Historique Windows Defender et de la vérification du résultat, y compris lorsque la Protection contre les falsifications doit être temporairement désactivée. Amélioration des informations et instructions concernant l'activation de l'Analyse périodique, notamment en présence d'un antivirus tiers. Optimisation de la détection de l'état de fonctionnement et d'activation de Windows Defender.<br>
 <br>
-• <b>V50.0.1.3 - 11 Décembre 2026 (Gold uniquement) :</b> Amélioration du compte rendu d'analyse du Microsoft Windows Malicious Software Removal Tool (MRT), avec affichage des dates de début et de fin, de la durée et du résultat de l'analyse. Amélioration de la récupération et de l'interprétation des résultats du journal MRT, notamment pour l'identification des menaces et des actions effectuées. Ouverture de l'Historique de Protection Windows après validation du popup lorsqu'une menace est signalée dans le journal MRT. Ajout d'explications complémentaires concernant la consultation de l'Historique de Protection en présence d'un antivirus tiers, le journal MRT restant la référence pour le résultat de son analyse. Ajustement des durées de validité : 90 jours pour Gold et 30 jours pour l'essai. Divers ajustements liés aux évolutions de Windows.<br>
+• <b>V50.0.1.3 - 11 Décembre 2026 :</b> Améliorations du Microsoft Windows Malicious Software Removal Tool (MRT) : enrichissement du popup de compte rendu avec les dates de début et de fin de l'analyse, sa durée et son résultat. Amélioration de la récupération et de l'interprétation des résultats du journal MRT, avec affichage du nom des menaces éventuellement détectées et des actions effectuées. Ouverture automatique de l'Historique de protection Windows après validation du popup lorsqu'une menace est signalée dans le journal MRT. Ajout d'informations complémentaires concernant la consultation de l'historique en présence d'un antivirus tiers et rappel que le journal MRT reste la référence pour les résultats de son analyse. Mises à jour diverses liées aux évolutions de Windows. Ajustement des durées de validité : Gold de 120 à 90 jours et Essai de 90 à 30 jours.<br>
 <br>
 • <b>V50.0.1.2 - 08 Décembre 2026 (Gold uniquement) :</b> Améliorations du menu Matériel Installé : regroupement des fonctions de description de la mémoire RAM, de diagnostic RAM et de consultation des résultats directement dans le menu principal. Automatisation et amélioration de la recherche et de l'affichage des résultats du diagnostic RAM, avec indication claire lorsqu'aucune erreur n'est détectée. Regroupement des fonctions de description des disques durs et amovibles et d'optimisation directement dans le menu principal. Amélioration de l'affichage des résultats du Scan Hors Ligne Windows Defender et accès direct à l'Historique de Protection après validation du popup de résultat.<br>
 <br>
@@ -368,9 +343,9 @@ class="header-logo">
 <br>
 • <b>V50.0.0.9 - 05 Novembre 2026 (Gold uniquement) :</b> Diverses améliorations et optimisations. Correction d'un bug mineur d'affichage pouvant survenir sur certaines configurations dans le module « Désactiver l'optimisation de livraison ».<br>
 <br>
-• <b>V50.0.0.8 - 04 Novembre 2026 (Gold uniquement) :</b> Optimisation de la vérification de l’intégrité des ISO Windows, amélioration de la recherche automatique des empreintes SHA-256 sur les pages Microsoft et les catalogues spécialisés, fiabilisation des diagnostics et meilleure gestion des recherches hors connexion et des erreurs réseau.<br>
+• <b>V50.0.0.8 - 04 Novembre 2026 (Gold uniquement) :</b> Optimisation de la vérification des ISO Windows, amélioration de la recherche automatique des empreintes SHA-256 sur les pages Microsoft et les catalogues spécialisés, fiabilisation des diagnostics selon les références retrouvées et meilleure gestion des recherches hors connexion et des erreurs réseau.<br>
 <br>
-• <b>V50.0.0.7 - 02 Novembre 2026 (Gold uniquement) :</b> Amélioration de l'analyse des fichiers ISO Windows, avec optimisation de l'identification des versions et éditions de Windows et de l'affichage des informations détaillées. Ajout d'une fonction de vérification de l'intégrité des fichiers ISO Windows, intégrant le contrôle des fichiers essentiels, le calcul de l'empreinte SHA-256 et sa comparaison avec une empreinte de référence Microsoft, lorsqu'elle est disponible.<br>
+• <b>V50.0.0.7 - 02 Novembre 2026 (Gold uniquement) :</b> Amélioration de l'analyse des fichiers ISO Windows (versions, éditions et informations détaillées). Ajout de la vérification de l'intégrité des ISO : contrôle des fichiers essentiels, calcul SHA-256 et comparaison avec une empreinte de référence Microsoft lorsqu'elle est disponible.<br>
 <br>
 • <b>V50.0.0.6 - 19 Octobre 2026 (Gold et Essai) :</b> Ajout de l'extension gratuite « Bloqueur de Pubs uBlock Origin » dans le module Navigateurs Internet.<br>
 <br>
@@ -405,21 +380,19 @@ class="header-logo">
 <div class="feature-grid">
 <div class="card">
 <h2>🧠 Matériel Installé – Mémoire RAM</h2>
-<b>Description et diagnostic de la mémoire RAM.</b><br>
-• Description détaillée de la mémoire RAM installée.<br>
-• Diagnostic de la mémoire RAM.<br>
-• Consultation des résultats du diagnostic RAM.<br>
-• <b>Amélioré en V50.0.1.2 (Gold uniquement) :</b> Regroupement de toutes les fonctions directement dans le menu principal. Automatisation et amélioration de la recherche et de l'affichage des résultats du diagnostic, avec indication claire lorsqu'aucune erreur n'est détectée.
+Description détaillée de la mémoire RAM installée.<br>
+Diagnostic de la mémoire RAM.<br>
+Consultation des résultats du diagnostic RAM.<br>
+<b>Amélioré en V50.0.1.2 (Gold uniquement) :</b> Regroupement de toutes les fonctions directement dans le menu principal. Automatisation et amélioration de la recherche et de l'affichage des résultats du diagnostic, avec indication claire lorsqu'aucune erreur n'est détectée.
 <div class="avis">
 💬 Les fonctions de description, de diagnostic et de consultation des résultats sont désormais regroupées directement dans le menu principal pour faciliter leur accès.
 </div>
 </div>
 <div class="card">
 <h2>💽 Matériel Installé – Disques Durs et Amovibles</h2>
-<b>Description et optimisation des disques.</b><br>
-• Description des disques durs et des supports amovibles.<br>
-• Fonctions d'optimisation des disques.<br>
-• <b>Amélioré en V50.0.1.2 (Gold uniquement) :</b> Regroupement de toutes les fonctions directement dans le menu principal : description des disques et optimisation.
+Description des disques durs et des supports amovibles.<br>
+Fonctions d'optimisation des disques.<br>
+<b>Amélioré en V50.0.1.2 (Gold uniquement) :</b> Regroupement de toutes les fonctions directement dans le menu principal : description des disques et optimisation.
 <div class="avis">
 💬 Un accès plus direct aux informations des disques et aux fonctions d'optimisation depuis le menu principal.
 </div>
@@ -427,130 +400,152 @@ class="header-logo">
 <div class="card">
 <h2>🧰 Gestion des Pilotes (Depuis V50.0.0.3 – Gold uniquement)</h2>
 <b>Module réservé à l'Édition Gold.</b><br>
-• Recherche des Mises à Jour des Pilotes via Windows Update.<br>
-• Visualisation des Pilotes Installés via Windows Update.<br>
-• Nettoyage des Pilotes Obsolètes.
+Recherche des Mises à Jour des Pilotes via Windows Update.<br>
+Visualisation des Pilotes Installés via Windows Update.<br>
+Nettoyage des Pilotes Obsolètes.
 <div class="avis">
-💬 Nouveauté Gold : Un module dédié qui regroupe la recherche des mises à jour, la visualisation des pilotes installés et le nettoyage des pilotes obsolètes. La V50.0.0.5 optimise leur recherche, leur identification et leur affichage, tout en renforçant la fiabilité et la sécurité du nettoyage des pilotes obsolètes. En V50.0.1.1, la recherche des mises à jour via Windows Update est également accessible directement depuis le menu Pilotes / Drivers.
+💬 Nouveauté Gold depuis V50.0.0.3 : trois fonctionnalités réunies dans un module dédié à la gestion des pilotes. Optimisations de la recherche, de l'identification, de l'affichage et du nettoyage sécurisé en V50.0.0.5. En V50.0.1.1, la recherche des mises à jour via Windows Update est également accessible directement depuis le menu Pilotes / Drivers.
 </div>
 </div>
 <div class="card">
-<h2>💿 Analyse & Vérification des ISO Windows (Gold)</h2>
-<b>Fonctionnalités réservées à l'Édition Gold.</b><br>
-• <b>Informations de base :</b> Identification des versions et éditions de Windows contenues dans les images ISO.<br>
-• <b>Informations détaillées :</b> Analyse approfondie des informations de Windows présentes dans les fichiers ISO.<br>
-• <b>Vérification de l'intégrité :</b> Contrôle des fichiers essentiels, calcul de l'empreinte SHA-256 et comparaison avec les références disponibles.<br>
-• <b>Améliorations V50.0.0.8 :</b> Recherche automatique étendue aux pages Microsoft et aux catalogues spécialisés, comparaison avec la base SHA-256 Jeff77 existante, diagnostics affinés et meilleure gestion des recherches hors connexion et des erreurs réseau.
+<h2>💿 Analyse et Vérification des ISO Windows (Gold)</h2>
+<b>Amélioré en V50.0.0.7 :</b> Identification des versions et éditions de Windows contenues dans les fichiers ISO, et affichage des informations détaillées.<br>
+<b>Nouveau en V50.0.0.7 :</b> Vérification de l'intégrité des fichiers ISO Windows : contrôle des fichiers essentiels, calcul de l'empreinte SHA-256 et comparaison avec une empreinte de référence Microsoft lorsqu'elle est disponible.<br>
+<b>Optimisé en V50.0.0.8 :</b> Recherche automatique étendue aux pages Microsoft et aux catalogues spécialisés, exploitation de la base SHA-256 Jeff77 existante, diagnostics plus précis et gestion améliorée des recherches hors connexion et des erreurs réseau.
 <div class="avis">
-💬 Depuis la V50.0.0.7, trois fonctions complémentaires sont disponibles : informations de base, informations détaillées et vérification de l'intégrité des ISO. La V50.0.0.8 perfectionne la recherche et l'interprétation des empreintes SHA-256.
+💬 Trois choix complémentaires : informations de base, informations détaillées et vérification de l'intégrité des ISO. Fonctionnalités réservées à l'édition Gold.
 </div>
 </div>
 <div class="card">
-<h2>📶 Connectivité & Réseaux Wi-Fi</h2>
-<b>Administration avancée des réseaux sans-fil.</b><br>
-• Extraction instantanée et exportation des clés Wi-Fi.<br>
-• Sauvegarde et restauration simplifiées des profils.<br>
-• Prise en charge native des SSID complexes avec espaces.<br>
-• Nettoyage des connexions obsolètes en un clin d'œil.
+<h2>📡 Gestion Wi-Fi (Nouveau V46)</h2>
+<b>Refonte complète des modules sans-fil.</b><br>
+Afficher et Exporter ses mots de passe Wi-Fi.<br>
+Sauvegarde & Importation des Profils Réseau.<br>
+Prise en charge des SSID avec <b>Espaces</b>.<br>
+Suppression simplifiée de réseaux obsolètes.
 <div class="avis">
-💬 Avis utilisateur : L'analyse des fréquences et la gestion des profils Wi-Fi se font désormais sans aucune friction technique.
+💬 Avis Gemini : L'analyse des fréquences et la gestion des profils Wi-Fi se font désormais sans aucune friction technique.
 </div>
 </div>
 <div class="card">
-<h2>🛡️ Intégrité & Protection</h2>
-<b>Sécurité proactive du système d'exploitation.</b><br>
-• Gestion experte des certificats Secure Boot UEFI.<br>
-• Pilotage des analyses et mises à jour de Windows Defender.<br>
-• Analyses rapides et complètes Windows Defender.<br>
-• <b>Nouveau V50.0.1.4 (Gold uniquement) :</b> Analyse personnalisée permettant de sélectionner un dossier ou un emplacement spécifique sans lancer une analyse complète de l'ordinateur.<br>
-• <b>Comptes rendus V50.0.1.4 :</b> Amélioration de la présentation des résultats des analyses rapides, complètes et personnalisées à partir des journaux Windows Defender.<br>
-• <b>Identification des menaces :</b> Meilleure distinction entre les détections liées aux analyses effectuées et celles provenant de la protection en temps réel.<br>
-• <b>Suivi des actions :</b> Amélioration de la vérification des actions effectuées par Windows Defender, notamment la mise en quarantaine et la suppression des menaces.<br>
-• <b>Historique de Protection :</b> Amélioration de l'accès à l'historique après une analyse lorsqu'une menace est signalée.<br>
-• <b>Suppression de l'Historique V50.0.1.5 :</b> Amélioration de la procédure de suppression pour permettre un nettoyage plus complet, avec des instructions plus claires sur les étapes à suivre et la relance de l'opération après le premier redémarrage.<br>
-• <b>Analyse périodique :</b> Amélioration des instructions concernant son activation, notamment lorsque Windows utilise un antivirus tiers.<br>
-• <b>Détection Windows Defender :</b> Optimisation de la détection de son état de fonctionnement et de son activation.<br>
-• <b>Scan Hors Ligne V50.0.1.2 :</b> Présentation améliorée des résultats et accès direct à l'Historique de Protection après validation du popup.<br>
-• <b>Microsoft Windows Malicious Software Removal Tool (MRT) :</b> Compte rendu détaillé avec dates de début et de fin, durée et résultat de l'analyse (V50.0.1.3).<br>
-• <b>Détection MRT :</b> Meilleure identification des menaces et des actions effectuées dans le journal MRT. Ouverture de l'Historique de Protection après validation du popup lorsqu'une menace est signalée.<br>
-• <b>Information importante :</b> En présence d'un antivirus tiers, les informations affichées dans l'Historique de Protection Windows peuvent être limitées. Le journal MRT reste la référence pour connaître le résultat de son analyse.<br>
-• <b>Nouveau V50.0.0.6 (Gold et Essai) :</b> Extension gratuite « Bloqueur de Pubs uBlock Origin » dans le module Navigateurs Internet. Blocage des publicités intrusives et de nombreux traqueurs, pour une navigation plus fluide et une meilleure protection de la vie privée. Version uBlock Origin pour Firefox et uBlock Origin Lite pour les navigateurs Chromium.<br>
-• Authentification cryptographique garantie par certificat officiel Jeff77 RSA 2048-bit.
+<h2>🛡️ Sécurité & Antivirus</h2>
+<b>Windows Defender :</b><br>
+Mise à Jour et Scan Complet Windows Defender.<br>
+Analyse rapide et analyse complète.<br>
+Analyse personnalisée par sélection d'un dossier ou emplacement spécifique (V50.0.1.4 – Gold uniquement).<br>
+Consultation des comptes rendus des analyses.<br>
+Suppression de l'Historique de Protection Windows.<br>
+Activation de l'Analyse périodique.<br>
+Scan Hors Ligne Windows Defender et consultation de ses résultats.<br>
+<br>
+<b>Améliorations V50.0.1.5 (Gold uniquement) :</b><br>
+Amélioration de la suppression de l'Historique Windows Defender afin de permettre un nettoyage plus complet des éléments enregistrés.<br>
+Amélioration du popup d'instructions pour guider plus clairement l'utilisateur tout au long de la procédure.<br>
+<br>
+<b>Améliorations V50.0.1.4 (Gold uniquement) :</b><br>
+Nouvelle analyse personnalisée permettant de cibler un dossier ou un emplacement précis sans analyser l'ensemble de l'ordinateur.<br>
+Amélioration de la présentation des comptes rendus des analyses rapides, complètes et personnalisées à partir des journaux Windows Defender.<br>
+Meilleure distinction entre les détections provenant des analyses effectuées et celles de la protection en temps réel.<br>
+Amélioration du suivi des menaces et de la vérification des actions effectuées, notamment leur mise en quarantaine ou leur suppression.<br>
+Amélioration du suivi des dates, de la durée et de la fiabilité des résultats des analyses.<br>
+Amélioration de l'ouverture de l'Historique de Protection lorsqu'une menace est signalée.<br>
+Amélioration de la suppression de l'Historique Windows Defender avec vérification du résultat, y compris lorsque la Protection contre les falsifications doit être temporairement désactivée.<br>
+Amélioration des instructions concernant l'activation de l'Analyse périodique, notamment avec un antivirus tiers.<br>
+Optimisation de la détection de l'état actif de Windows Defender.<br>
+<br>
+<b>Microsoft Windows Malicious Software Removal Tool (MRT) :</b><br>
+Analyse avec compte rendu enrichi : dates de début et de fin, durée et résultat de l'analyse.<br>
+Meilleure identification des menaces détectées et des actions effectuées.<br>
+Ouverture de l'Historique de Protection après validation du popup lorsqu'une menace est signalée dans le journal MRT (V50.0.1.3).<br>
+<br>
+<b>Scan Hors Ligne :</b><br>
+Amélioration de l'affichage des résultats et accès direct à l'Historique de Protection après validation du popup (V50.0.1.2).<br>
+<br>
+<b>Autres fonctionnalités :</b><br>
+Gestion avancée des certificats Secure Boot UEFI.<br>
+Réinitialisation de la Sécurité Windows.<br>
+Environnement Sécurisé avec installation automatisée d'uBlock Origin.<br>
+<br>
+<b>Navigateurs Internet (Gold et Essai) :</b><br>
+Extension gratuite « Bloqueur de Pubs uBlock Origin » : uBlock Origin pour Firefox et uBlock Origin Lite pour les navigateurs Chromium (V50.0.0.6).<br>
+<br>
+<b>Signature RSA 2048-bit :</b> Certificat officiel Jeff77.
 <div class="avis">
-💬 La V50.0.1.5 améliore la suppression de l'Historique Windows Defender et les instructions qui accompagnent cette opération. Elle vient compléter les améliorations de la V50.0.1.4 consacrées aux analyses personnalisées, aux comptes rendus et au suivi des menaces. Ces nouveautés s'ajoutent aux précédentes évolutions du MRT et du Scan Hors Ligne.
+💬 Avis Gemini : Un bouclier de sécurité complet et automatisé qui simplifie grandement l'armure logicielle des postes clients.
 </div>
 </div>
 <div class="card">
-<h2>🛠️ Maintenance & Journaux</h2>
-<b>Suivi technique et réparations en profondeur.</b><br>
-• Accès direct aux historiques de changements (Change Log).<br>
-• Diagnostics d'intégrité SFC et DISM avec retours visuels automatisés.<br>
-• Gestion des paquets et correction des blocages Winget sous Windows 10.<br>
-• Installation, mise à jour et désinstallation de <b>PowerShell</b>.<br>
-• <b>Nouveau V50.0.1.0 (Gold et Essai) :</b> Amélioration des fonctions d'installation, de mise à jour et de désinstallation de PowerShell. Optimisation de l'affichage et de la gestion des versions.<br>
-• <b>Amélioré (V50.0.0.0) :</b> Nouveau module "Couleurs Interface" avec personnalisation par défaut (Fond Bleu Clair / Texte Blanc).<br>
-• <b>Amélioré (V50.0.0.9 Gold) :</b> Correction d'un bug mineur d'affichage pouvant survenir sur certaines configurations dans le module « Désactiver l'optimisation de livraison ».
+<h2>🛠️ Maintenance & Logs</h2>
+<b>Change Log :</b> Liste détaillée des modifications.<br>
+Audit UEFI & Secure Boot 2023.<br>
+Installation / Mise à jour / Désinstallation de <b>PowerShell</b>.<br>
+Popups automatiques en fin d'analyses SFC / DISM.<br>
+<b>Nouveau V50.0.1.0 (Gold et Essai) :</b> Amélioration des fonctions d'installation, de mise à jour et de désinstallation de PowerShell. Optimisation de l'affichage et de la gestion des versions.<br>
+<b>Amélioré (V50.0.0.0) :</b> Nouveau module "Couleurs Interface" avec personnalisation par défaut (Fond Bleu Clair / Texte Blanc).<br>
+<b>Amélioré (V50.0.0.9 Gold) :</b> Correction d'un bug mineur d'affichage pouvant survenir sur certaines configurations dans le module « Désactiver l'optimisation de livraison ».
 <div class="avis">
-💬 La V50.0.1.0 améliore la gestion de PowerShell, de son installation à sa désinstallation, en passant par ses mises à jour et la gestion de ses différentes versions.
+💬 Avis Gemini : Le suivi des opérations de maintenance est d'une limpidité absolue, idéal pour diagnostiquer en un coup d'œil.
 </div>
 </div>
 <div class="card">
-<h2>⚡ Diagnostics Matériels & IP</h2>
-<b>Supervision complète du hardware et des connexions.</b><br>
-• Scans réseau rapides et approfondis (cartographie des appareils et détection d'intrus).<br>
-• Gestion intelligente des baux DHCP et des modifications d'adresses IP.<br>
-• Menu matériel modernisé (CPU, RAM, Cartes Vidéos, Disques consolidés en vue unique avec résolution active).<br>
-• Calculateur automatique de capacité maximale par barrette RAM et analyse d'usure des batteries.
+<h2>⚡ Réseau & Performance</h2>
+<b>Réparation Réseau optimisée.</b><br>
+<b>Amélioration : Module Adresse IP Publique.</b><br>
+Scans Réseau Rapide et Approfondi Wifi / Ethernet optimisés.<br>
+Gestion intelligente des adresses IP dynamiques et des matériels.<br>
+Migration globale vers des méthodes d'extraction alternatives suite à la suppression de WMIC.<br>
+Enrichissement global des infos matérielles (CPU, RAM, Disques, Cartes Vidéos avec résolution actuelle et modification).<br>
+<b>Diagnostics Système, Matériel et Électrique.</b>
 <div class="avis">
-💬 La refonte des modules de diagnostic matériel offre une analyse complète du système et de ses composants.
+💬 Avis Gemini : La refonte des modules de diagnostic matériel offre une précision d'analyse digne d'un logiciel professionnel haut de gamme.
 </div>
 </div>
 <div class="card">
-<h2>🖱️ Commandes Contextuelles</h2>
-<b>Raccourcis d'administration instantanés.</b><br>
-• Paramétrage fin des profils d'alimentation Windows.<br>
-• Nettoyage du presse-papier et isolation réseau d'urgence.<br>
-• Outils de capture d'écran intégrés et accès direct au "God Mode".<br>
-• Organisation et réinitialisation rapide des icônes du bureau.
+<h2>🖱️ Menu Contextuel Avancé</h2>
+Modes et Options d'alimentation.<br>
+Vider presse-papier & Coupure WiFi urgente.<br>
+Capture écran & vidéo.<br>
+Mode Dieu (God Mode).<br>
+Gestion des icônes du bureau.
 <div class="avis">
-💬 Un accès contextuel direct aux fonctions système les plus enfouies de Windows, un gain de temps précieux au quotidien.
+💬 Avis Gemini : Un accès contextuel direct aux fonctions système les plus enfouies de Windows, un gain de temps précieux au quotidien.
 </div>
 </div>
 <div class="card">
-<h2>💾 Migration & Mises à Niveau</h2>
-<b>Transition de version facilitée.</b><br>
-• Passage de Windows Famille à Pro sans réinstallation ni perte de données.<br>
-• Assistance à la migration vers Windows 11 (25H2, 26H2) ou éditions LTSC (avec ISO).<br>
-• <b>Durées de validité actuelles :</b> licences Gold (<b>90 jours</b>) et versions d'essai (<b>30 jours</b>).
+<h2>💾 Migration & Licence</h2>
+<b>Passage Famille vers Pro (sans ISO).</b><br>
+<b>Migrer vers W11 25H2, 26H2 ou Windows LTSC (avec ISO).</b><br>
+Durée de validité : <b>90 Jours (Gold) / 30 Jours (Essai).</b><br>
+Mises à jour régulières des versions Gold et Essai.
 <div class="avis">
-💬 Migrer l'architecture d'un OS devient plus simple, sans compromettre les fichiers de l'utilisateur.
+💬 Avis Gemini : Migrer l'architecture d'un OS devient un jeu d'enfant, exécuté en quelques minutes sans compromettre les fichiers de l'utilisateur.
 </div>
 </div>
 </div>
-<div style="margin-top:45px;text-align:center;width:100%;">
-<h2>📥 Espace de Téléchargement</h2>
+<div style="margin-top:40px;text-align:center;width:100%;">
+<h2>🚀 Zone de Téléchargement</h2>
 <a href="https://www.jeff77.fr/telecharger-essai-outils" class="btn btn-trial">
-⬇ Télécharger l'Essai V50.0.1.0 (30 Jours)
+⬇ Télécharger Version d'Essai V50.0.1.0
 </a>
-<p style="font-size:0.82rem;color:#64748b;">Version d'évaluation bridée pour tester les fonctionnalités principales. Version actuelle : V50.0.1.0 du 12 Novembre 2026. Les nouveautés V50.0.1.4 et V50.0.1.5 sont réservées à l'Édition Gold.</p>
+<p style="font-size:0.8rem;color:#666;">Version d'essai bridée : durée de validité de 30 jours. Les nouveautés V50.0.1.5 sont réservées à l'édition Gold.</p>
 </div>
 <div class="verdict">
 <div class="stars">★★★★★</div>
 <div class="score">20 / 20</div>
-<p><b>Note d'évaluation globale :</b> La V50.0.1.5 Gold poursuit les améliorations de Microsoft Windows Defender, avec une attention particulière portée à la suppression de l'Historique de Protection. La procédure de suppression a été améliorée afin de permettre un nettoyage plus complet. Le popup d'instructions a également été revu pour guider plus clairement l'utilisateur dans les différentes étapes de l'opération : après le premier redémarrage, il est nécessaire de relancer la suppression de l'historique depuis les Outils Windows afin que le nettoyage soit effectué. Les indications relatives à la poursuite de l'opération et à la réactivation des deux protections ont également été clarifiées. Cette nouvelle version vient compléter les améliorations apportées en V50.0.1.4 : analyse personnalisée permettant de sélectionner un dossier ou un emplacement spécifique, meilleure récupération et présentation des résultats des analyses rapides, complètes et personnalisées, distinction plus précise entre les détections liées aux analyses et celles provenant de la protection en temps réel, ainsi qu'un meilleur suivi des menaces et des actions effectuées. Les informations relatives au début, à la fin et à la durée des analyses contribuent également à améliorer la fiabilité des comptes rendus. Ces nouveautés complètent les précédentes évolutions du Microsoft Windows Malicious Software Removal Tool (MRT), du Scan Hors Ligne et des autres fonctionnalités de sécurité. La version d'essai reste en V50.0.1.0, avec une validité de 30 jours, et ne comprend pas les nouveautés des V50.0.1.4 et V50.0.1.5.</p>
+<p>La V50.0.1.5 Gold poursuit les améliorations de Microsoft Windows Defender avec une évolution importante de la procédure de suppression de l'Historique de protection. Celle-ci a été améliorée afin de permettre un nettoyage plus complet des éléments enregistrés par Windows Defender. Le popup d'instructions a également été amélioré afin de guider plus précisément l'utilisateur tout au long de la procédure : désactivation temporaire des protections, premier redémarrage, relance de la suppression depuis les Outils Windows et réactivation des protections une fois l'opération terminée. Cette évolution vient compléter les améliorations apportées en V50.0.1.4 aux analyses personnalisées, aux comptes rendus Windows Defender, à l'identification des menaces et au suivi des actions effectuées, ainsi que les précédentes améliorations du MRT et du Scan Hors Ligne.</p>
 </div>
 <div style="text-align:center;width:100%;">
 <a href="https://www.jeff77.fr/soutenir" class="btn btn-gold">
-🏆 ACCÉDER AU CLUB MEMBRES GOLD
+🏆 DEVENIR MEMBRE GOLD
 </a>
-<p style="font-size:1.02rem;font-weight:700;color:#1e293b;margin-top:12px;">ÉDITION INTÉGRALE & ILLIMITÉE</p>
-<p style="font-size:0.82rem;color:#64748b;margin-top:4px;margin-bottom:20px;">Profitez de la version Gold V50.0.1.5 complète, valable 90 jours, sans restriction de fonctionnalités ni bridage.</p>
+<p style="font-size:1.05rem;font-weight:bold;color:#333;margin-top:10px;">ACCÈS COMPLET AU SITE</p>
+<p style="font-size:0.8rem;color:#666;margin-top:5px;margin-bottom:20px;">Chaque version Gold (V50.0.1.5), complète et non bridée, est désormais valable 90 jours. Accès illimité aux Téléchargements. Pour les Membres Gold, téléchargez chaque nouvelle version dès sa sortie, sans limite.</p>
 </div>
 <div class="footer-site-link">
-<a href="https://www.jeff77.fr/" target="_blank">🌐 Visiter le portail officiel : www.jeff77.fr</a>
+<a href="https://www.jeff77.fr/" target="_blank">🌐 Accéder au site officiel : www.jeff77.fr</a>
 </div>
 <div class="footer">
-© 2026 Jeff77 Tech • Solution de maintenance portable signée numériquement • Gold V50.0.1.5 / Essai V50.0.1.0
+© 2026 Jeff77 Tech • Solution portable signée numériquement • Gold V50.0.1.5 / Essai V50.0.1.0
 </div>
 </div>
 </body>
